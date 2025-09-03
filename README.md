@@ -24,10 +24,13 @@
 ## 🙋‍♂️ About Me
 <img align="right" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" width="300">
 
-- 🔭 I’m currently focusing on full-stack development and building projects to hone my skills.
-- 🌱 I’m diving deep into **[Next.js](https://nextjs.org/)** and exploring advanced TypeScript concepts.
-- 🎯 **2024 Goals**: Become a TypeScript Ninja 🥷🏻 and contribute to open-source projects.
-- 🤝 Always open to networking with like-minded individuals and collaborating on exciting projects.
+👩🏻‍💻 I’m a Computer Science Engineer specialized in Artificial Intelligence, with strong skills in Full-Stack Development and building scalable AI-powered applications.
+
+🚀 Currently mastering Next.js, TypeScript, and AI/ML frameworks to create intelligent and high-performance solutions.
+
+🎯 2025 Goal: To leverage my expertise in Artificial Intelligence & Web Development to build impactful, real-world products and contribute to cutting-edge tech innovations.
+
+🤝 Open to Software Engineer | AI/ML Engineer | Full-Stack Developer opportunities, and excited to collaborate on challenging projects where I can bring both technical depth and creative problem-solving.
 
 <br clear="right">
 
