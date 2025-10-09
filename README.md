@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1500&pause=500&color=fdb74e&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;DevOps+Engineer;Tech+Enthusiast;Blogger;Crypto+Explorer" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1500&pause=500&color=fdb74e&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;AI-ML;Tech+Enthusiast;Software-Engineer;" alt="Typing SVG"/>
   </a>
 </p>
 
